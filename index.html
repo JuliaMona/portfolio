@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Julia — Email Designer & Developer</title>
+  <title>Email/Web Designer & Developer</title>
   <meta name="description" content="Responsive HTML email design and development portfolio by Julia. Table-based email coding, Outlook-safe layouts, mobile optimization, and production-ready campaigns." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,17 +70,7 @@
       letter-spacing:.02em;
     }
 
-    .brand__mark{
-      width:42px;
-      height:42px;
-      border-radius:14px;
-      background:linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
-      color:#fff;
-      display:grid;
-      place-items:center;
-      box-shadow:0 14px 28px rgba(33,78,134,.18);
-      font-size:14px;
-    }
+   
 
     .nav{
       display:flex;
@@ -771,14 +761,327 @@
 .case-details strong{
   color: #12253a;
 }
+      .about-snippet{
+  padding: 10px 0 20px;
+}
+
+.about-snippet__card{
+  background: rgba(255,255,255,.88);
+  border: 1px solid rgba(23,33,43,.08);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  padding: 28px;
+}
+
+.about-snippet__card h2{
+  margin: 14px 0 10px;
+  font-size: clamp(28px, 3vw, 42px);
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+
+.about-snippet__card p{
+  margin: 0;
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+     .about-snippet{
+  padding: 20px 0 30px;
+}
+
+.about-snippet__grid{
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 24px;
+  align-items: center;
+
+  background: rgba(255,255,255,.88);
+  border: 1px solid rgba(23,33,43,.08);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  padding: 32px;
+}
+
+.about-snippet__content h2{
+  margin: 14px 0 10px;
+  font-size: clamp(30px, 3vw, 44px);
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+
+.about-snippet__content p{
+  margin: 0;
+  max-width: 520px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.about-snippet__photo{
+  display: flex;
+  justify-content: flex-end;
+}
+
+.about-snippet__photo img{
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 1px solid rgba(23,33,43,.08);
+  box-shadow: 0 20px 50px rgba(18,34,54,.12);
+}
+   
+  .work-tabs{
+  padding: 10px 0 34px;
+}
+
+.work-tabs__nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:18px;
+}
+
+.work-tabs__btn{
+  min-height:46px;
+  padding:0 18px;
+  border-radius:999px;
+  border:1px solid rgba(23,33,43,.10);
+  background:#fff;
+  color:var(--text);
+  font:inherit;
+  font-weight:700;
+  cursor:pointer;
+  transition:all .25s ease;
+}
+
+.work-tabs__btn:hover{
+  transform:translateY(-2px);
+  border-color:rgba(33,78,134,.24);
+}
+
+.work-tabs__btn.is-active{
+  background:linear-gradient(135deg, var(--accent), var(--accent-2));
+  color:#fff;
+  border-color:transparent;
+  box-shadow:0 14px 28px rgba(33,78,134,.16);
+}
+
+.work-tabs__panel{
+  display:none;
+}
+
+.work-tabs__panel.is-active{
+  display:block;
+  animation:fadePanel .35s ease;
+}
+
+.work-tabs__grid{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0,1fr));
+  gap:18px;
+}
+
+.work-thumb{
+  background:rgba(255,255,255,.88);
+  border:1px solid rgba(23,33,43,.08);
+  border-radius:26px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  transition:all .3s ease;
+}
+
+.work-thumb:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow-hover);
+  border-color:rgba(33,78,134,.14);
+}
+
+.work-thumb img{
+  width:100%;
+  aspect-ratio:16/11;
+  object-fit:cover;
+  background:#eef3f8;
+}
+
+.work-thumb__meta{
+  padding:16px;
+}
+
+.work-thumb__meta strong{
+  display:block;
+  font-size:16px;
+  margin-bottom:4px;
+}
+
+.work-thumb__meta span{
+  font-size:13px;
+  color:var(--muted);
+}
+
+@keyframes fadePanel{
+  from{opacity:0; transform:translateY(8px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+@media (max-width:1080px){
+  .work-tabs__grid{
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+@media (max-width:760px){
+  .work-tabs__grid{
+    grid-template-columns:1fr;
+  }
+}
+      .work-thumb img{
+  border-radius: 14px;
+  transform: scale(1.02);
+}
+      .work-thumb:hover img{
+  transform: scale(1.05);
+}
+   .brand__mark--clean{
+  background:none;
+  box-shadow:none;
+  border-radius:0;
+  display:flex;
+  align-items:center;
+}
+
+.logo-jm{
+  width: 52px; 
+  height: auto;
+}
+      .logo-jm{
+  transition: transform .3s ease;
+}
+
+.brand:hover .logo-jm{
+  transform: scale(1.05);
+}
+     .mini-email__grid--premium{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:12px;
+  margin-top:12px;
+}
+
+.mini-email__module.premium{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+
+.mini-email__module.premium:hover{
+  transform:translateY(-4px);
+}
+
+.mini-email__image{
+  border-radius:14px;
+  overflow:hidden;
+  border:1px solid rgba(23,33,43,.06);
+  background:#f5f8fb;
+  aspect-ratio:1 / 1;
+  box-shadow:0 10px 24px rgba(18,34,54,.08);
+}
+
+.mini-email__image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.mini-email__caption{
+  font-size:11px;
+  font-weight:600;
+  color:#607081;
+  text-align:center;
+  letter-spacing:.02em;
+}
+      .mini-email__image{
+  position:relative;
+}
+
+.mini-email__image::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0);
+  transition:.25s;
+}
+
+.mini-email__module.premium:hover .mini-email__image::after{
+  background:rgba(0,0,0,0.08);
+}
   </style>
 </head>
 <body>
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="#top" aria-label="Julia portfolio home">
-        <span class="brand__mark">JD</span>
-        <span>Julia — Email Designer & Developer</span>
+<span class="brand__mark brand__mark--logo">
+<span class="brand__mark brand__mark--clean">
+  <svg class="logo-jm" viewBox="0 0 140 70" xmlns="http://www.w3.org/2000/svg" fill="none">
+
+    <style>
+      .jm-lux-light {
+        font-family: "Cormorant Garamond", "Times New Roman", serif;
+        font-size: 44px;
+        font-style: italic;
+        font-weight: 500;
+        fill: #1e1b18;
+        letter-spacing: 0.5px;
+      }
+
+      .br-lux-light {
+        stroke: #1e1b18;
+        stroke-width: 1.4;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        opacity: 0.9;
+        stroke-dasharray: 60;
+        stroke-dashoffset: 60;
+        animation: draw 1.2s ease forwards;
+      }
+
+      .jm-text{
+        opacity: 0;
+        transform: translateY(6px);
+        animation: fadeIn 0.8s ease forwards;
+        animation-delay: 0.6s;
+      }
+
+      @keyframes draw {
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+
+      @keyframes fadeIn {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+
+    <!-- brackets -->
+    <path class="br-lux-light" d="M18 17 L6 35 L18 53" />
+    <path class="br-lux-light" d="M122 17 L134 35 L122 53" />
+
+    <!-- jm -->
+    <text x="43" y="46" class="jm-lux-light jm-text">jm</text>
+
+  </svg>
+</span>
+</span>
+          <span>Email/Web Designer & Developer</span>
       </a>
 
       <nav class="nav" aria-label="Primary navigation">
@@ -800,20 +1103,20 @@
       <div class="container hero__grid">
         <div class="hero-card">
           <div>
-            <span class="eyebrow">Responsive HTML email portfolio</span>
+            <span class="eyebrow">Email, web & design portfolio</span>
             <h1>
-              I build emails
-              <span>that look good and actually work.</span>
+              I design and build clean, 
+              <span>conversion-focused digital experiences</span>
             </h1>
             <p class="hero__lead">
-              Email designer and developer focused on table-based HTML, mobile optimization, and reliable rendering in Gmail, Outlook, Apple Mail, and major ESP platforms.
-            </p>
+            Email & Web Designer / Developer creating responsive HTML emails, polished websites, and visually strong digital experiences built for real-world use.
+              </p>
 
             <div class="hero-meta">
-              <div class="hero-meta__item">Figma to HTML email</div>
-              <div class="hero-meta__item">Responsive layouts</div>
-              <div class="hero-meta__item">Outlook-safe coding</div>
-              <div class="hero-meta__item">Inline CSS</div>
+              <div class="hero-meta__item">Figma to code</div>
+              <div class="hero-meta__item">Responsive email development</div>
+              <div class="hero-meta__item">Web UI & landing pages</div>
+         
             </div>
 
             <div class="hero-actions">
@@ -824,16 +1127,16 @@
 
           <div class="hero-stats">
             <div class="hero-stat">
-              <strong>3+</strong>
-              <span>Portfolio email case studies ready for hiring</span>
+              <strong>300+</strong>
+              <span>Email, web, and design projects delivered</span>
             </div>
             <div class="hero-stat">
-              <strong>100%</strong>
-              <span>Table-based, production-style layouts</span>
+              <strong>Production</strong>
+              <span>HTML emails and websites built for real-world use</span>
             </div>
             <div class="hero-stat">
-              <strong>Mobile</strong>
-              <span>Optimized structure for smaller screens</span>
+              <strong>Responsive</strong>
+              <span>Optimized for multiple screens and environments</span>
             </div>
           </div>
         </div>
@@ -855,23 +1158,45 @@
                 <h3>Engineered for industrial B2B communication</h3>
                 <p>Clean hierarchy, clear CTA, and production-focused structure.</p>
               </div>
-              <div class="mini-email__block">
-                <strong>Content modules</strong>
-                <div class="mini-email__grid">
-                  <div class="mini-email__cell"></div>
-                  <div class="mini-email__cell"></div>
-                  <div class="mini-email__cell"></div>
-                </div>
-              </div>
+             <div class="mini-email__block">
+  <strong>Content modules</strong>
+
+  <div class="mini-email__grid mini-email__grid--premium">
+
+    <div class="mini-email__module premium">
+      <div class="mini-email__image">
+        <img src="https://nordic-treats.com/wp-content/uploads/2026/04/module-hero.webp" alt="Hero section">
+      </div>
+      <div class="mini-email__caption">Hero / Offer</div>
+    </div>
+
+    <div class="mini-email__module premium">
+      <div class="mini-email__image">
+        <img src="https://nordic-treats.com/wp-content/uploads/2026/04/module-content.webp" alt="Content section">
+      </div>
+      <div class="mini-email__caption">Content block</div>
+    </div>
+
+    <div class="mini-email__module premium">
+      <div class="mini-email__image">
+        <img src="https://nordic-treats.com/wp-content/uploads/2026/04/module-cta.webp" alt="CTA section">
+      </div>
+      <div class="mini-email__caption">CTA / Conversion</div>
+    </div>
+
+  </div>
+</div>
             </div>
           </div>
 
           <div class="mini-card">
-            <h3>What employers usually want to see</h3>
+            <h3>Email campaign designed for industrial services, balancing technical clarity with conversion-focused layout</h3>
             <ul class="mini-list">
-              <li>Pixel-accurate email builds from Figma or PSD.</li>
-              <li>Cross-client resilience, especially for Outlook.</li>
-              <li>Clean, modular HTML that can be reused by marketing teams.</li>
+              <li>Modular structure for scalable content updates
+
+</li>
+              <li>Clean hierarchy for complex engineering messaging</li>
+              <li>Cross-client tested, including Outlook compatibility</li>
             </ul>
           </div>
         </aside>
@@ -883,15 +1208,19 @@
         <div class="section-head">
           <div>
             <h2>Selected email work</h2>
-            <p>Use these cards to show employers both visual quality and technical depth. Replace the demo links with your real previews, GitHub repos, or CodePen entries.</p>
+            <p>
+Selected email projects showcasing visual execution and technical expertise. More work and source code are available on GitHub.
+</p>
           </div>
         </div>
 
         <div class="cases-grid">
         <article class="case-card">
-  <div class="case-card__media">
-    <img src="/images/severstal-preview.jpg" alt="Severstal email preview">
-  </div>
+   <div class="case-card__media">
+                 <div class="email-shot" aria-hidden="true">
+              <img src="https://nordic-treats.com/wp-content/uploads/2026/04/case2.webp" alt="Severstal email preview">
+               </div>
+            </div>
 
   <div class="case-card__body">
     <span class="case-card__kicker">B2B / Industrial</span>
@@ -927,10 +1256,14 @@
     </div>
   </div>
 </article>
+            
       <article class="case-card">
-  <div class="case-card__media">
-    <img src="/images/nordic-treats-easter-preview.jpg" alt="Nordic Treats Easter email preview">
-  </div>
+ 
+           <div class="case-card__media">
+                 <div class="email-shot" aria-hidden="true">
+              <img src="https://nordic-treats.com/wp-content/uploads/2026/04/nordic-treats-easter-full2.webp" alt="Nordic Treats Easter email preview">
+               </div>
+            </div>
 
   <div class="case-card__body">
     <span class="case-card__kicker">E-commerce / Seasonal Campaign</span>
@@ -972,9 +1305,11 @@
 </article>
 
         <article class="case-card">
-  <div class="case-card__media">
-    <img src="/images/newsletter-preview.jpg" alt="Lifestyle newsletter email">
-  </div>
+   <div class="case-card__media">
+                 <div class="email-shot" aria-hidden="true">
+              <img src="https://nordic-treats.com/wp-content/uploads/2026/04/case3.webp" alt="Lumiere email preview">
+               </div>
+            </div>
 
   <div class="case-card__body">
     <span class="case-card__kicker">Newsletter / Lifestyle</span>
@@ -1004,10 +1339,10 @@
     </p>
 
     <div class="case-card__footer">
-      <a class="link-chip" href="https://github.com/JuliaMona/newsletter_email" target="_blank">
+      <a class="link-chip" href="https://github.com/JuliaMona/beauty" target="_blank">
         View code
       </a>
-      <a class="link-chip" href="https://juliamona.github.io/newsletter_email/" target="_blank">
+      <a class="link-chip" href="https://juliamona.github.io/beauty/" target="_blank">
         Live preview
       </a>
     </div>
@@ -1016,46 +1351,187 @@
         </div>
       </div>
     </section>
+      
+<section class="about-snippet">
+  <div class="container">
+    <div class="about-snippet__grid">
+      <div class="about-snippet__content">
+        <span class="eyebrow">About</span>
+        <h2>Design-minded developer focused on email and web</h2>
+        <p>
+          I create responsive HTML emails and clean web layouts with attention to visual quality,
+          cross-client compatibility, and production-ready structure.
+        </p>
+      </div>
+      <div class="about-snippet__photo">
+        <img src="images/julia.jpg" alt="Julia Monakhova">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="work-tabs" id="more-work">
+  <div class="container">
 
+    <div class="section-head">
+      <div>
+        <h2>Work across disciplines</h2>
+        <p>
+         A broader selection of work across web, email campaigns, and visual design — showcasing different styles, industries, and communication goals.
+        </p>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="work-tabs__nav">
+     
+      <button class="work-tabs__btn" data-tab="email">Email</button>
+         <button class="work-tabs__btn is-active" data-tab="web">Web</button>
+      <button class="work-tabs__btn" data-tab="graphics">Graphics</button>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="work-tabs__content">
+
+   
+      <!-- EMAIL -->
+      <div class="work-tabs__panel" data-panel="email">
+        <div class="work-tabs__grid">
+
+          <article class="work-thumb">
+            <img src="images/email-1.jpg" alt="">
+            <div class="work-thumb__meta">
+              <strong>B2B campaign</strong>
+              <span>Industrial email</span>
+            </div>
+          </article>
+
+          <article class="work-thumb">
+            <img src="images/email-2.jpg" alt="">
+            <div class="work-thumb__meta">
+              <strong>E-commerce email</strong>
+              <span>Promo campaign</span>
+            </div>
+          </article>
+
+          <article class="work-thumb">
+            <img src="images/email-3.jpg" alt="">
+            <div class="work-thumb__meta">
+              <strong>Editorial newsletter</strong>
+              <span>Lifestyle email</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+   <!-- WEB -->
+    <div class="work-tabs__panel is-active" data-panel="web">
+  <div class="work-tabs__grid">
+
+    <a class="work-thumb" href="https://mindhaber.pro" target="_blank" rel="noreferrer">
+      <img src="https://nordic-treats.com/wp-content/uploads/2026/04/mindhaber-pro-preview.webp" alt="Mindhaber website preview">
+      <div class="work-thumb__meta">
+        <strong>Mindhaber.pro</strong>
+        <span>Consulting website / calm editorial UI</span>
+      </div>
+    </a>
+
+    <a class="work-thumb" href="https://nordic-treats.com" target="_blank" rel="noreferrer">
+      <img src="https://nordic-treats.com/wp-content/uploads/2026/04/nordic-treats-preview.webp" alt="Nordic Treats website preview">
+      <div class="work-thumb__meta">
+        <strong>Nordic-treats.com</strong>
+        <span>WooCommerce store / premium Nordic food retail</span>
+      </div>
+    </a>
+
+    <a class="work-thumb" href="https://juliamona.github.io/karelia-lake-houses/" target="_blank" rel="noreferrer">
+      <img src="https://nordic-treats.com/wp-content/uploads/2026/04/karelia-preview.webp" alt="Karelia Lake houses website preview">
+      <div class="work-thumb__meta">
+        <strong>Karelia-lake.ru</strong>
+        <span>Luxury rental website / Hospitality & booking experience</span>
+      </div>
+    </a>
+
+  </div>
+</div>
+      <!-- GRAPHICS -->
+      <div class="work-tabs__panel" data-panel="graphics">
+        <div class="work-tabs__grid">
+
+          <article class="work-thumb">
+            <img src="images/graphics-1.jpg" alt="">
+            <div class="work-thumb__meta">
+              <strong>Ad banners</strong>
+              <span>Campaign visuals</span>
+            </div>
+          </article>
+
+          <article class="work-thumb">
+            <img src="images/graphics-2.jpg" alt="">
+            <div class="work-thumb__meta">
+              <strong>Social media</strong>
+              <span>Brand content</span>
+            </div>
+          </article>
+
+          <article class="work-thumb">
+            <img src="images/graphics-3.jpg" alt="">
+            <div class="work-thumb__meta">
+              <strong>Print layout</strong>
+              <span>Editorial design</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+      
     <section id="skills">
       <div class="container skills-wrap">
         <div class="skills-card">
           <h3>Technical strengths</h3>
-          <ul class="skills-list">
-            <li>
-              <span class="num">01</span>
-              <div>
-                <strong>Responsive HTML emails</strong>
-                Table-based structures, spacing systems, content stacking, and mobile-safe components.
-              </div>
-            </li>
-            <li>
-              <span class="num">02</span>
-              <div>
-                <strong>Cross-client awareness</strong>
-                Practical attention to Gmail, Outlook, Apple Mail, and common ESP constraints.
-              </div>
-            </li>
-            <li>
-              <span class="num">03</span>
-              <div>
-                <strong>Design-to-code workflow</strong>
-                Converting Figma files into clean production-ready HTML with consistent structure.
-              </div>
-            </li>
-            <li>
-              <span class="num">04</span>
-              <div>
-                <strong>Visual quality</strong>
-                Strong layout composition, premium presentation, and good CTA prioritization.
-              </div>
-            </li>
-          </ul>
-          <div class="quote">
-            <strong>Best positioning for job applications</strong>
-            Present yourself as <em>Email Designer & Developer</em> or <em>Email Developer (HTML / Responsive / Cross-client)</em> rather than only “designer”.
+       <ul class="skills-list">
+  <li>
+    <span class="num">01</span>
+    <div>
+      <strong>Responsive HTML email development</strong>
+     Table-based layouts built for reliable rendering across Gmail, Outlook, Apple Mail, and major ESP platforms. Built with inline CSS and reusable modules.
+    </div>
+  </li>
+
+  <li>
+    <span class="num">02</span>
+    <div>
+      <strong>Cross-client compatibility</strong>
+      Practical handling of Outlook limitations, Gmail quirks, and consistent behavior across email clients.
+    </div>
+  </li>
+
+  <li>
+    <span class="num">03</span>
+    <div>
+      <strong>Design-to-code workflow</strong>
+      Translating Figma and PSD designs into clean, modular, production-ready HTML email templates.
+    </div>
+  </li>
+
+  <li>
+    <span class="num">04</span>
+    <div>
+      <strong>Layout and visual execution</strong>
+      Clear hierarchy, strong composition, and conversion-focused structure with well-placed CTAs.
+    </div>
+  </li>
+</ul>
+
+
+<div class="quote">
+  <strong>Positioning</strong>
+ <em> Email & Web Designer / Developer</em> combining visual design with production-ready HTML email development and cross-client expertise.
+</div>
           </div>
-        </div>
 
         <div class="process-card" id="process">
           <h3>How I work</h3>
@@ -1097,7 +1573,7 @@
       <div class="container cta-shell">
         <div class="cta-main">
           <span class="eyebrow">Available for freelance or full-time</span>
-          <h2>Need a reliable email designer and developer?</h2>
+          <h2>Need a reliable Email & Web Designer / Developer?</h2>
           <p>I create responsive HTML emails for campaigns, newsletters, promotions, and B2B communication with a clean visual approach and production-ready code.</p>
           <div class="hero-actions">
             <a class="btn btn--primary" href="mailto:julia.monahova@gmail.com">julia.monahova@gmail.com</a>
@@ -1117,9 +1593,12 @@
       <div><strong>GitHub</strong>github.com/JuliaMona</div>
     </li>
     <li>
-      <span class="num">CV</span>
-      <div><strong>Portfolio</strong>View my email projects below</div>
+      <span class="num">&#128205;</span>
+      <div><strong>Location</strong>Available for freelance and full-time opportunities</div>
     </li>
+     
+      <li> <span class="num"></span>
+          <div><strong>Work</strong>Email design, HTML email development, responsive web design</div></li>
   </ul>
 </div>
       </div>
@@ -1128,13 +1607,30 @@
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
-      <div>© <span id="year"></span> Julia — Email Designer & Developer</div>
+      <div>© <span id="year"></span>Julia Monakhova - Email/Web Designer & Developer</div>
       <div>Built as a single-file portfolio page for easy Netlify deployment.</div>
     </div>
   </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+     
+
+const tabs = document.querySelectorAll('.work-tabs__btn');
+const panels = document.querySelectorAll('.work-tabs__panel');
+
+tabs.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const target = btn.dataset.tab;
+
+    tabs.forEach(b => b.classList.remove('is-active'));
+    panels.forEach(p => p.classList.remove('is-active'));
+
+    btn.classList.add('is-active');
+    document.querySelector(`[data-panel="${target}"]`).classList.add('is-active');
+  });
+});
+
   </script>
 </body>
 </html>
